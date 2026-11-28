@@ -1,0 +1,12 @@
+{
+ "sha256": "3209b91d0367f6c76bffcc150375a6ad867f9d49146b169949b1e7c34a7c7419",
+ "model": "medium",
+ "segments": [],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " סליחה"
+  ]
+ ]
+}
