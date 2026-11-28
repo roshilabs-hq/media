@@ -1,0 +1,21 @@
+{
+ "sha256": "442b69df5e9c1ddcd8abc30998fa8ce9e8e70d871088fe3f0e2bf7eaf449f721",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " אתה עושה ב boleh פסי��을 שrolling еще"
+  ],
+  [
+   25.8,
+   " Gro Hal degenerates"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " I'm going to have some bags and we got 20 dollars in my bucket"
+  ]
+ ]
+}
