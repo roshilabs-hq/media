@@ -1,0 +1,45 @@
+{
+ "sha256": "429097c45b0448c297c78ec720806e7d1feec24f04ab082b8f82db20a61e3ee7",
+ "model": "medium",
+ "segments": [
+  [
+   0.22,
+   " שם ניפ mujer"
+  ],
+  [
+   5.02,
+   " ז partially"
+  ],
+  [
+   7.7,
+   " א amazed"
+  ],
+  [
+   14.86,
+   " bruno"
+  ],
+  [
+   22.6,
+   " שפנ expiration"
+  ],
+  [
+   24.82,
+   " ניפ sola"
+  ],
+  [
+   27.38,
+   " שפנ Fach convenient"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " That in the accident, because this must be heaven"
+  ],
+  [
+   7.8,
+   " I got to test the fire, come up in the spot looking extra flat"
+  ]
+ ]
+}
