@@ -1,0 +1,21 @@
+{
+ "sha256": "fe2cb9b78d6b78b55a864547fcc5e8033bc6f72f87d677078f6ebb35a33db151",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " יד נם ט vedere"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " That in the accident, because this must be heaven"
+  ],
+  [
+   7.7,
+   " I got to test the fire, come up in the spot looking extra fly"
+  ]
+ ]
+}
