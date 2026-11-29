@@ -1,0 +1,33 @@
+{
+ "sha256": "3fa9d226c2e8301b44af50535f60c6a12597e0164641940cdbecdae30ed49aeb",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " אהם,"
+  ],
+  [
+   2.0,
+   " You, you, you, you, you know what to do"
+  ],
+  [
+   5.5,
+   " It's time to put your phone down and raise your attitude"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.52,
+   " אההם"
+  ],
+  [
+   1.92,
+   " You, you, you, you, you, you, you know what to do"
+  ],
+  [
+   5.68,
+   " It's time to put your phone down and raise your ass to"
+  ]
+ ]
+}
