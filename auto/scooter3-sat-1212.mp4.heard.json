@@ -1,0 +1,25 @@
+{
+ "sha256": "241ce316c53beaa0a2db104ce7a75aeaabdd56c74ec8ef4ca4b11a88c5db10a6",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " בואו בואו"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.4,
+   " הוו הוו!"
+  ],
+  [
+   2.0,
+   " הוו!"
+  ],
+  [
+   3.48,
+   " עלי, עלי, עלי!"
+  ]
+ ]
+}
