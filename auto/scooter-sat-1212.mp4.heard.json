@@ -1,0 +1,21 @@
+{
+ "sha256": "960a689d7ec049c53b4f72b79152a84740d2acc220c945a025b99707ea191cd2",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " חיים עק refuse"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.78,
+   " אווווווווווווווווו"
+  ],
+  [
+   3.7,
+   " עלי"
+  ]
+ ]
+}
