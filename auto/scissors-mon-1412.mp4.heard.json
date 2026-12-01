@@ -1,0 +1,12 @@
+{
+ "sha256": "3e5fdfc32bd7ff0df0eaaabad6066b0c0d70b85020bb7e2082610f892fd193f7",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " פרדר33� själv"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": []
+}
