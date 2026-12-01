@@ -1,0 +1,17 @@
+{
+ "sha256": "035d84d8155d8a08b095e3bdbc99588acd242a52508f4ea531d2a03b3bea9419",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   "ena"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " מוזיקה"
+  ]
+ ]
+}
