@@ -1,0 +1,21 @@
+{
+ "sha256": "826c57c52aaafd498a50518ad8f868e841cde9de6f3c4d22c7bf249a7ea1bd39",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " prisoner"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " אההההההההה."
+  ],
+  [
+   2.24,
+   " פאיירבו."
+  ]
+ ]
+}
