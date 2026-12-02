@@ -1,0 +1,37 @@
+{
+ "sha256": "bbb24c828e789c70f84df3611300fb3faea7aa65ed7b6c77668f5890339feca6",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " מיי"
+  ],
+  [
+   2.28,
+   " -\"רrü Meaning...\""
+  ],
+  [
+   3.3,
+   " does not matter"
+  ],
+  [
+   5.46,
+   " do not do"
+  ],
+  [
+   6.92,
+   " do not do"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " איי..."
+  ],
+  [
+   2.08,
+   " פיירבונד"
+  ]
+ ]
+}
