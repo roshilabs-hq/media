@@ -1,0 +1,17 @@
+{
+ "sha256": "6402bd5d840e84351f3cbe26411a3fa644c7f04e877526bec0a7e725c34e5408",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " וסias знаю הר interacts also"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " אדוני היושב-ראש, כנסת נכבדה, נכבדה, נכבדה, נכבדה, "
+  ]
+ ]
+}
