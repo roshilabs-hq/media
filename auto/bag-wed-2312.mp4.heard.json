@@ -1,0 +1,12 @@
+{
+ "sha256": "88011f86f771635dce4905234aaeb860584a0f27c2866d76c5fcd58fbb0d30cc",
+ "model": "medium",
+ "segments": [],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " פרי, אוברנאנס, פרי, you just set me free בי-I-P, walking easily, with so casually, לא קי-גי, דוקטימטלי, that's a guarantee, talk to me, numbers never lie, add it up, that's me."
+  ]
+ ]
+}
