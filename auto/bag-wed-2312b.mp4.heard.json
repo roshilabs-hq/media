@@ -1,0 +1,25 @@
+{
+ "sha256": "4def5fd39b58829abc21c61174cf2911d2d1dc0fbc07819adf41bb5bf611c3a8",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " קדicit lackey"
+  ],
+  [
+   9.28,
+   " פירקן"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " פרי, אוברננה, פרי, you just set me free, b.r.p, walking easily, with so casually, לא קי-גי,"
+  ],
+  [
+   5.84,
+   " לא קי-מטאלי, that's a guarantee, talk to me, numbers never lie, add it up, that's me."
+  ]
+ ]
+}
