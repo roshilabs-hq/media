@@ -1,0 +1,33 @@
+{
+ "sha256": "505c9221c334c0cd98bb57bb7c9b292f04f1226227e73d586a9e8154a73e7402",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " תודה"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.92,
+   " אוקיי,"
+  ],
+  [
+   2.42,
+   " תודה."
+  ],
+  [
+   3.18,
+   " Thankful for the pain and the weight that we're taking off for me."
+  ],
+  [
+   6.24,
+   " It's all of a stop."
+  ],
+  [
+   7.66,
+   " I'm on the obstacles and obstacles as possible if you can just believe man. I'm in a..."
+  ]
+ ]
+}
