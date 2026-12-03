@@ -1,0 +1,33 @@
+{
+ "sha256": "7b83ba76a8999cfe785893aae54a58d56086e67648178a7a61199ac1f6e35915",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " עמ ק Einsatz Entertainer"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " יואו!"
+  ],
+  [
+   3.04,
+   " יואו!"
+  ],
+  [
+   4.8,
+   " יואו!"
+  ],
+  [
+   5.0,
+   " בואו!"
+  ],
+  [
+   6.22,
+   " יואו!"
+  ]
+ ]
+}
