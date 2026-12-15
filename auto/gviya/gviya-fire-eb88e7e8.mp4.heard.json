@@ -1,0 +1,17 @@
+{
+ "sha256": "eb88e7e8c3aefdb0c928352844219976e08c0f4a93fa8dbc872c5f5bf1b72943",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " לכ fabulity"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " זה יותר מבין לדעת על הדמגיה שאנחנו עושים כי הייתי צריכה לדעת אבל הייתי עושה את זה עםכם"
+  ]
+ ]
+}
