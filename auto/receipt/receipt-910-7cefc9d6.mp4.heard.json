@@ -1,0 +1,17 @@
+{
+ "sha256": "7cefc9d6a178c6646b9c9bd91b100efe1e5dc2e8dd6b5b4d95a07374ffbea07c",
+ "model": "medium",
+ "segments": [
+  [
+   0.0,
+   " מה שחוזר אצלכם, אני דואג שיקרה לבד"
+  ]
+ ],
+ "model_he": "ivrit-ai/whisper-large-v3-turbo-ct2",
+ "segments_he": [
+  [
+   0.0,
+   " מה שחוזר אצלכם, אני דואג שיקרה לבד."
+  ]
+ ]
+}
